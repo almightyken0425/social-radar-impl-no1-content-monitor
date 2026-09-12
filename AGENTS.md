@@ -8,7 +8,7 @@
 
 - Spec git 是本 module 的行為規格仲裁端，位於同產品 `no3_product_specs/no1_content_monitor/`
 - Design git 不建立，profile 為 app_basic
-- 配對以 `decision_framework_router` 的註冊表為準
+- 配對以 `product-scope` 的註冊表為準
 
 ---
 
@@ -32,8 +32,8 @@
 
 ## 原生工作規則
 
-- 任何改動先使用 `decision_framework_router`
-- Markdown 改動使用 `universal_writing_linter`
+- 任何改動先使用 `product-scope`
+- Markdown 改動使用 `doc-markdown`
 - Impl 變動要對照 Spec 的 `no3_logics/no1_content_monitor_logic.md`
 - 跨層 branch 名稱必須一致
 - 配對 commit 內容必須一致

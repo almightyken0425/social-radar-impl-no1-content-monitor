@@ -8,13 +8,14 @@
 
 - Spec git 是本 module 的行為規格仲裁端，位於同產品 `no3_product_specs/no1_content_monitor/`
 - Design git 不建立，profile 為 app_basic
-- 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
 ## 架構分工
 
-- 抓取與篩選判斷段落由 Claude in Chrome 操作瀏覽器搭配 LLM 代理執行，不在本 repo 腳本化
+- 取得貼文與篩選依規格進行。本 Git 不提供抓取腳本，依當次授權選擇工具。
+- 未確認當次範圍、收件端與傳送授權前不推播。產品文件不啟動巡邏或排程。
 - 組訊息與推播段落為機械式流程，由本 repo 的 `push_to_discord.py` 承載
 - 抓取端輸出的候選貼文清單，格式須符合本 repo `no1_candidates_schema.md` 定義後，才能餵給推播腳本
 

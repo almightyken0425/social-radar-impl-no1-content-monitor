@@ -1,6 +1,8 @@
 # 候選貼文 JSON 輸入格式
 
-`push_to_discord.py` 讀取單一 JSON 檔，結構如下。
+`push_to_discord.py` 讀取單一 JSON 檔。確認傳送授權後，以 HTTP POST 逐批送到 Discord Webhook。接收位址由執行環境提供，候選資料與接收設定不加入 Git 或共用索引。
+
+## 候選資料
 
 - `content`：字串，選填，整批推播的開頭文字，只出現在第一批訊息
 - `posts`：陣列，每筆代表一篇通過 Spec 判斷邏輯的候選貼文
